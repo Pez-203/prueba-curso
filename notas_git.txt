@@ -4,20 +4,20 @@ usado para crear un nuevo repositorio donde se guardaran las versiones y ramas d
 --- git add <Nombre del archivo>
 usado para añadir nuevos archivos en el git
 
--. 
-usado para añadir todos lo archivos que no se hayan agregado
+    -. 
+    usado para añadir todos lo archivos que no se hayan agregado
 
--p o --patch
-usado para que se guarden los cambio del codigo por completo o por pedasos  (esta parte explicame que hacen todos estos de manera sencilla:
-y - stage this hunk
-n - do not stage this hunk
-q - quit; do not stage this hunk or any of the remaining ones
-a - stage this hunk and all later hunks in the file
-d - do not stage this hunk or any of the later hunks in the file
-s - split the current hunk into smaller hunks
-e - manually edit the current hunk
-p - print the current hunk, 'P' to use the pager
-? - print help)
+    -p o --patch
+    usado para que se guarden los cambio del codigo por completo o por pedasos  (esta parte explicame que hacen todos estos de manera sencilla:
+    y - stage this hunk
+    n - do not stage this hunk
+    q - quit; do not stage this hunk or any of the remaining ones
+    a - stage this hunk and all later hunks in the file
+    d - do not stage this hunk or any of the later hunks in the file
+    s - split the current hunk into smaller hunks
+    e - manually edit the current hunk
+    p - print the current hunk, 'P' to use the pager
+    ? - print help)
 
 --- git status
 usado para mostrar el estado actual del directorio y ademas ver en que ramas estas
@@ -25,9 +25,15 @@ usado para mostrar el estado actual del directorio y ademas ver en que ramas est
 --- git commit
 crea un nuevo commit (un registro de cambios en tu repositorio)
 
--m 
-significa mensaje usado para describir el cambio que hiciste
+    -m 
+    significa mensaje usado para describir el cambio que hiciste
 
 --- git diff 
 para ver las diferencias del ultimo commit y el que tenemos
+
+--- git log
+para ver los commit y quien a echo los cambios
+
+    --oneline
+    para tener una vista mas simplificada de git log
 
