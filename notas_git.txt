@@ -71,5 +71,6 @@ marca el nombre de los repositorios remotos
     -v 
     muestra el url a la que esta asignada el repositorio
 
-    
+--- git push
+usado para publicar el codigo en el repositorio remoto
     
