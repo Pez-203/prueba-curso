@@ -50,6 +50,7 @@ para ver las ramas del git y saber en cual estas
     usado para crear una nueva rama 
 
     -b
+    usado para crear y ademas ponerte en una nueva ruta
 
     -d <nombre de rama>
     usado para eliminar una rama
