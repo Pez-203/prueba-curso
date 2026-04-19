@@ -47,7 +47,12 @@ para ver los commit y quien a echo los cambios
 para ver las ramas del git y saber en cual estas
 
     <nombre de la rama>
-    usado para crear una nueva rama y 
+    usado para crear una nueva rama 
+
+    -b
+
+    -d <nombre de rama>
+    usado para eliminar una rama
 
 --- git checkout <nombre del archivo>
 usado para cambiar de rama
