@@ -58,4 +58,6 @@ para ver las ramas del git y saber en cual estas
 --- git checkout <nombre del archivo>
 usado para cambiar de rama
 
+--- git marge <nombre de la ruta>
+usado para unir la rama que dija a la que estes
 
