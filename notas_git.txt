@@ -19,6 +19,9 @@ usado para añadir nuevos archivos en el git
     p - print the current hunk, 'P' to use the pager
     ? - print help)
 
+    -u 
+    para actualizar el indice reflejar los archivos modificados o eliminados
+
 --- git status
 usado para mostrar el estado actual del directorio y ademas ver en que ramas estas
 
