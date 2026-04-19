@@ -39,4 +39,3 @@ para ver los commit y quien a echo los cambios
 
     --oneline
     para tener una vista mas simplificada de git log
-
