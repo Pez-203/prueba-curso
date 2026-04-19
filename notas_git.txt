@@ -60,3 +60,16 @@ usado para cambiar de rama
 
 --- git marge <nombre de la ruta>
 usado para unir la rama que dija a la que estes
+
+
+--- git remote
+marca el nombre de los repositorios remotos
+
+    -add <nombre>
+    usada para agregar un repositorio remoto
+
+    -v 
+    muestra el url a la que esta asignada el repositorio
+
+    
+    
