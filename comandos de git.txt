@@ -1,14 +1,22 @@
--- git init 
+--- git init 
 usado para crear un nuevo repositorio donde se guardaran las versiones y ramas del git
 
--- git add <Nombre del archivo>
+--- git add <Nombre del archivo>
 usado para añadir nuevos archivos en el git
 
--- git status
+-. 
+usado para añadir todos lo archivos que no se hayan agregado
+
+-p o --patch
+usado para que se guarden los cambio del codigo por completo o por pedasos  (esta parte ponme todos los)
+
+
+--- git status
 usado para mostrar el estado actual del directorio y ademas ver en que ramas estas
 
--- git commit
+--- git commit
 crea un nuevo commit (un registro de cambios en tu repositorio)
 
 -m 
 significa mensaje usado para describir el cambio que hiciste
+
