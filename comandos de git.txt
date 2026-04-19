@@ -8,8 +8,16 @@ usado para añadir nuevos archivos en el git
 usado para añadir todos lo archivos que no se hayan agregado
 
 -p o --patch
-usado para que se guarden los cambio del codigo por completo o por pedasos  (esta parte ponme todos los)
-
+usado para que se guarden los cambio del codigo por completo o por pedasos  (esta parte explicame que hacen todos estos de manera sencilla:
+y - stage this hunk
+n - do not stage this hunk
+q - quit; do not stage this hunk or any of the remaining ones
+a - stage this hunk and all later hunks in the file
+d - do not stage this hunk or any of the later hunks in the file
+s - split the current hunk into smaller hunks
+e - manually edit the current hunk
+p - print the current hunk, 'P' to use the pager
+? - print help)
 
 --- git status
 usado para mostrar el estado actual del directorio y ademas ver en que ramas estas
