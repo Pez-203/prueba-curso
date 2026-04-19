@@ -40,3 +40,16 @@ para ver los commit y quien a echo los cambios
     --oneline
     para tener una vista mas simplificada de git log
 
+    -p 
+    usado para ver el codigo entre cada commit de los que se modifico de manera mas detallada
+
+--- git branch 
+para ver las ramas del git y saber en cual estas
+
+    <nombre de la rama>
+    usado para crear una nueva rama
+
+--- git checkout <nombre del archivo>
+usado para cambiar de rama
+
+
